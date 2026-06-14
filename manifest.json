@@ -1,0 +1,16 @@
+{
+  "name": "JARVIS — Personal AI Assistant",
+  "short_name": "JARVIS",
+  "description": "Tera personal voice-controlled AI assistant — sab kuch ek jagah",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020b18",
+  "theme_color": "#00d4ff",
+  "orientation": "portrait",
+  "icons": [
+    {"src": "icon.svg", "sizes": "192x192", "type": "image/svg+xml"},
+    {"src": "icon.svg", "sizes": "512x512", "type": "image/svg+xml"}
+  ],
+  "categories": ["productivity","utilities","lifestyle"],
+  "lang": "hi"
+}
